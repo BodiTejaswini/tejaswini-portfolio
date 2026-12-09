@@ -7,7 +7,7 @@ const skills = [
   { name: "SQL / MySQL", category: "Database", icon: "DB" },
   { name: "HTML & CSS", category: "Frontend", icon: "HT" },
   { name: "React.js", category: "Frontend", icon: "Re" },
-  { name: "Django", category: "Backend · Learning", icon: "Dj" },
+  { name: "Django", category: "Backend Development", icon: "Dj" },
   { name: "Machine Learning", category: "AI / ML Fundamentals", icon: "AI" },
   { name: "Git & GitHub", category: "Tools", icon: "Gi" },
   { name: "Microsoft Excel", category: "Tools", icon: "Ex" },
@@ -15,21 +15,38 @@ const skills = [
 
 const projects = [
   {
-    title: "Personal Fitness Tracker",
-    category: "Python Application",
+    title: "Daily Fit – Personal Fitness Tracker",
+    category: "Full-Stack Django Web Application",
     description:
-      "A Python application to organize fitness-related information and manage records using CSV file handling.",
-    technologies: ["Python", "CSV"],
-    github: "https://github.com/B-Tejaswini/fitnesstracker",
+      "Developed and deployed a personal fitness tracking web application with user registration and authentication, complete fitness record management (add, view, edit and delete), weekly progress analytics, BMI calculation and estimated calorie calculation. Integrated PostgreSQL for database management.",
+    technologies: [
+      "Python",
+      "Django",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PostgreSQL",
+      "Neon",
+      "Render",
+      "Git",
+      "GitHub",
+    ],
+    github: "https://github.com/BodiTejaswini/fitnesstracker",
+    live: "https://fitnesstracker-29j1.onrender.com",
   },
   {
     title: "Cross-Platform Food Catalog",
     category: "Mobile Application",
     description:
       "A cross-platform food catalog featuring category-based navigation, food browsing and shared cart state management.",
-    technologies: ["React Native", "Expo", "JavaScript", "Context API"],
+    technologies: [
+      "React Native",
+      "Expo",
+      "JavaScript",
+      "Context API",
+    ],
     github:
-      "https://github.com/B-Tejaswini/cross-platform-food-catalog",
+      "https://github.com/BodiTejaswini/cross-platform-food-catalog",
     live: "https://snack.expo.dev/@b-tejaswini/d7f5aa",
   },
 ];
@@ -73,9 +90,12 @@ const certificates = [
 ];
 
 function App() {
+  const githubProfile = "https://github.com/BodiTejaswini";
+  const linkedInProfile =
+    "https://www.linkedin.com/in/bodi-tejaswini-8a6a5b294/";
+
   return (
     <div className="portfolio">
-
       {/* NAVIGATION */}
       <header className="navbar">
         <a href="#home" className="brand">
@@ -88,6 +108,7 @@ function App() {
           <a href="#skills">Skills</a>
           <a href="#education">Education</a>
           <a href="#projects">Projects</a>
+          <a href="#certifications">Certifications</a>
           <a href="#contact">Contact</a>
         </nav>
 
@@ -97,7 +118,6 @@ function App() {
       </header>
 
       <main>
-
         {/* HOME */}
         <section className="hero section-wrap" id="home">
           <div className="hero-content">
@@ -107,16 +127,17 @@ function App() {
               I'm <span>Bodi Tejaswini</span>
             </h1>
 
-            <h2>Python Developer & AI/ML Graduate</h2>
+            <h2>Python Full-Stack Developer & AI/ML Graduate</h2>
 
             <p className="hero-description">
               A B.Tech graduate specializing in Artificial Intelligence
               and Machine Learning, passionate about Python development,
-              building applications and exploring intelligent technologies.
+              building web applications and exploring intelligent technologies.
             </p>
 
             <div className="hero-tags">
               <span>Python</span>
+              <span>Django</span>
               <span>React</span>
               <span>SQL</span>
               <span>AI / ML</span>
@@ -133,7 +154,7 @@ function App() {
 
             <div className="social-links">
               <a
-                href="https://github.com/B-Tejaswini"
+                href={githubProfile}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -141,7 +162,7 @@ function App() {
               </a>
 
               <a
-                href="https://www.linkedin.com/in/bodi-tejaswini-8a6a5b294/"
+                href={linkedInProfile}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -179,7 +200,7 @@ function App() {
               graduate from Malla Reddy Engineering College for Women.
               I enjoy learning new technologies and turning ideas into
               practical applications. My interests include Python
-              development, web technologies and AI/ML fundamentals.
+              development, Django, web technologies and AI/ML fundamentals.
             </p>
 
             <div className="stats-grid">
@@ -190,7 +211,7 @@ function App() {
 
               <div className="stat-card">
                 <strong>02</strong>
-                <span>Completed Projects</span>
+                <span>Featured Projects</span>
               </div>
 
               <div className="stat-card">
@@ -224,7 +245,7 @@ function App() {
           </div>
 
           <p className="learning-note">
-            Currently learning Django and strengthening backend development skills.
+            Currently strengthening Django and full-stack development skills.
           </p>
         </section>
 
@@ -265,7 +286,7 @@ function App() {
             <p className="eyebrow">WHAT I'VE BUILT</p>
             <h2>Featured <span>Projects</span></h2>
             <p className="section-subtitle">
-              A selection of my completed development work.
+              A selection of my development work.
             </p>
           </div>
 
@@ -273,8 +294,11 @@ function App() {
             {projects.map((project, index) => (
               <article className="project-card" key={project.title}>
                 <div className="project-number">0{index + 1}</div>
+
                 <p className="project-category">{project.category}</p>
+
                 <h3>{project.title}</h3>
+
                 <p className="project-description">
                   {project.description}
                 </p>
@@ -378,7 +402,7 @@ function App() {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/bodi-tejaswini-8a6a5b294/"
+              href={linkedInProfile}
               target="_blank"
               rel="noreferrer"
             >
@@ -387,7 +411,7 @@ function App() {
             </a>
 
             <a
-              href="https://github.com/B-Tejaswini"
+              href={githubProfile}
               target="_blank"
               rel="noreferrer"
             >
@@ -396,14 +420,12 @@ function App() {
             </a>
           </div>
         </section>
-
       </main>
 
       <footer className="footer">
         <p>Designed & built by Bodi Tejaswini</p>
         <p>© 2026 All rights reserved.</p>
       </footer>
-
     </div>
   );
 }
