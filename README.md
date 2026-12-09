@@ -1,16 +1,75 @@
-# React + Vite
+# Bodi Tejaswini | Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio! This website showcases my background, technical skills, projects, internship experience and certifications.
 
-Currently, two official plugins are available:
+🌐 **Live Portfolio:** https://boditejaswini.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About
 
-## React Compiler
+I am Bodi Tejaswini, a B.Tech graduate specializing in Artificial Intelligence and Machine Learning. I am interested in Python development, frontend development and building practical applications.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Git and GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Portfolio Sections
+
+- Home – Introduction and professional overview
+- About – Background and education
+- Skills – Technical skills
+- Projects – Completed projects
+- Experience – Internship experience
+- Certifications – Professional learning and certificates
+- Contact – Contact information and social links
+
+## Featured Projects
+
+### 1. Personal Fitness Tracker
+- Built using Python and CSV.
+- GitHub: https://github.com/B-Tejaswini/fitnesstracker
+
+### 2. Cross-Platform Food Catalog
+- Built using React Native, Expo and JavaScript.
+- GitHub: https://github.com/B-Tejaswini/cross-platform-food-catalog
+- Live Demo: https://snack.expo.dev/@b-tejaswini/d7f5aa
+
+## Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/B-Tejaswini/tejaswini-portfolio.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd tejaswini-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Contact
+
+- **Email:** tejuteja088@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/bodi-tejaswini-8a6a5b294/
+- **GitHub:** https://github.com/B-Tejaswini
+
+---
+
+Thank you for visiting my portfolio!
